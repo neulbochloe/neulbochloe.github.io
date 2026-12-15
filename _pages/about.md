@@ -40,3 +40,45 @@ My research interests lie broadly in **Bayesian and frequentist nonparametrics a
 - Nonparametric Function Estimation
 - Statistical Learning Theory
 - Uncertainty Quantification
+  
+<style>
+html:not([data-theme="dark"]) {
+  --global-bg-color: #FCFAF9;
+  --global-theme-color: #89596B;
+  --global-hover-color: #704353;
+  --global-divider-color: #EED4DA;
+}
+
+html:not([data-theme="dark"]) body {
+  background-color: #FCFAF9 !important;
+  color: #333333;
+}
+
+html:not([data-theme="dark"]) #navbar {
+  background-color: #F5E6EA !important;
+}
+
+html:not([data-theme="dark"]) .nav-item.active .nav-link {
+  color: #89596B !important;
+}
+
+.social .contact-icons {
+  font-size: 2.8rem !important;
+}
+
+.profile .more-info,
+.profile .more-info p {
+  font-family: inherit !important;
+  font-size: 0.95rem !important;
+  line-height: 1.6;
+}
+
+html:not([data-theme="dark"]) footer {
+  background-color: #F5E6EA !important;
+  color: #66545B !important;
+}
+
+html:not([data-theme="dark"]) footer a {
+  color: #89596B !important;
+}
+</style>
