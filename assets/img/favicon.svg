@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 120 120">
+  <rect x="4" y="4"
+        width="112" height="112"
+        rx="16"
+        fill="#EED4DA"/>
+  <text x="60" y="62"
+        text-anchor="middle"
+        dominant-baseline="middle"
+        font-family="Georgia, serif"
+        font-size="48"
+        fill="#89596B">GK</text>
+</svg>
