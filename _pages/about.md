@@ -31,16 +31,16 @@ I am an M.S. student in the Department of Statistics at Sungkyunkwan University 
 
 Prior to joining SKKU, I obtained two bachelor's degrees from the University of Amsterdam, the Netherlands: one in Econometrics and Data Science and the other in Actuarial Science.
 
-My research interests lie broadly in **Bayesian and frequentist nonparametrics and statistical learning theory**. I am particularly interested in nonparametric function estimation, uncertainty quantification, and the theoretical foundations of statistical inference and learning.
+My primary research interests are in **Bayesian nonparametrics and nonparametric function estimation**. More broadly, I am interested in Bayesian and frequentist approaches to nonparametric inference, uncertainty quantification, and the theoretical foundations of statistical learning.
 
 ### Research Interests
 
-- Bayesian Nonparametrics
+- **Bayesian Nonparametrics**
+- **Nonparametric Function Estimation**
 - Frequentist Nonparametrics
-- Nonparametric Function Estimation
-- Statistical Learning Theory
 - Uncertainty Quantification
-  
+- Statistical Learning Theory
+
 <style>
 html:not([data-theme="dark"]) {
   --global-bg-color: #FCFAF9;
