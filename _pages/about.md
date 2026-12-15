@@ -14,7 +14,7 @@ profile:
     <p>Seoul, South Korea</p>
 
 selected_papers: false
-social: false
+social: true
 
 announcements:
   enabled: false
