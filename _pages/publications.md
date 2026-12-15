@@ -7,7 +7,31 @@ nav: true
 nav_order: 2
 ---
 
-<div class="publications">
+<style>
+  .research-publications h2 {
+    font-size: 1.65rem;
+    font-weight: 500;
+    margin-top: 2rem;
+    margin-bottom: 1.25rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 1px solid var(--global-divider-color);
+  }
+
+  .research-publications h2.bibliography {
+    display: none;
+  }
+
+  .research-publications ol.bibliography {
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+  }
+
+  .research-publications ol.bibliography li {
+    margin-bottom: 1.5rem;
+  }
+</style>
+
+<div class="publications research-publications">
 
 <h2>Journal Publications</h2>
 
