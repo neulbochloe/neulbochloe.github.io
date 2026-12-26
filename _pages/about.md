@@ -6,7 +6,7 @@ subtitle: M.S. Student in Statistics | Sungkyunkwan University
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: prof_pic.jpeg
   image_circular: false
   more_info: >
     <p>Department of Statistics</p>
